@@ -1,2 +1,2 @@
 # Ms-Word
-This repository contain my Ms Word creative ideas 
+This repository contain my creative ideas   using Ms word 
